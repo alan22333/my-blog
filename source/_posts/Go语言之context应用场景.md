@@ -1,12 +1,13 @@
 ---
 title: Go语言之context应用场景
 description: 'go context的常见应用场景和最佳实践，其中很多在复杂业务中的才涉及到，按需阅读即可，例如学习最常用的数据库事务、优雅关闭等等'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-08-26 16:23:09
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 并发
 ---
 
 # 0. 速览：牢记的五条铁律

@@ -1,12 +1,13 @@
 ---
 title: Go语言之Wire依赖注入
 description: '以最常见的 Handler + Service + DAO 三层架构为例，逐步展示如何使用 wire 管理依赖'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-08-22 08:41:29
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 工程实践
 ---
 
 

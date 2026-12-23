@@ -1,12 +1,13 @@
 ---
-title: go语言之各种空切片的应用
+title: Go语言之各种空切片的应用
 description: 'Go 语言中的“空切片（empty slice）”是一个经常遇到但容易混淆的概念。'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-06-09 09:54:46
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 

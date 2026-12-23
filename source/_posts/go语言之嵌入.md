@@ -1,12 +1,13 @@
 ---
-title: go语言之嵌入
+title: Go语言之嵌入
 description: 'Go 语言中嵌入（embedding）摒弃了传统面向对象语言中“类继承”的复杂性，取而代之的是一种显式组合'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-14 13:22:09
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 Go 语言中嵌入（embedding）**是一种设计哲学和工程思维的体现，它摒弃了传统面向对象语言（如 Java/C++）中“类继承”的复杂性，取而代之的是一种**显式组合（composition over inheritance）的设计风格。

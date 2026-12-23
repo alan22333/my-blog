@@ -1,12 +1,13 @@
 ---
-title: go语言之测试与基准测试入门
+title: Go语言之测试与基准测试入门
 description: 'Go 鼓励使用简洁的语法编写测试用例，帮助开发者保证代码质量和性能。本文科普向，鼠鼠认为这一块知识想要深入学习还需要在具体项目中实践'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-30 18:21:45
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 工程实践
 ---
 
 ## 📌 一、Go 的测试框架介绍

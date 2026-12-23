@@ -1,12 +1,13 @@
 ---
 title: Go语言之RPC实践学习笔记
-description: ''
-tags: ['rpc','go']
-toc: false
+description: 'Go 语言 net/rpc：RPC 的核心原理与规范、应用场景及 gRPC 展望'
+tags: ['RPC', 'Go']
+toc: true
 date: 2025-11-16 18:03:16
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - Web与后端
 ---
 
 `net/rpc` 是 Go 语言标准库中实现远程过程调用的利器，虽然现在 gRPC 更为流行，但 `net/rpc` 以其简洁、易用和“Go-way”的设计哲学，在很多纯 Go 项目的内部通信中仍然占有一席之地。

@@ -1,10 +1,12 @@
 ---
 title: 指针vs引用
 description: ' Java 和 Go 在实际开发中都大量使用“引用”，区别在于：Go 需要你手动声明使用指针，而 Java 默认一切对象就是引用。'
-tags: []
-toc: false
+tags: ['Go', 'Java']
+toc: true
 date: 2025-05-11 09:41:27
 categories:
+    - 技术
+    - 编程通识
 ---
 
 ---

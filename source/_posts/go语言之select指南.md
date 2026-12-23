@@ -1,12 +1,13 @@
 ---
-title: go语言之select指南
+title: Go语言之select指南
 description: '通俗化学习select语法的用法'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-26 08:57:21
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 并发
 ---
 
 **想象一下场景：**

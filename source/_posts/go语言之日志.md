@@ -1,12 +1,13 @@
 ---
-title: go语言之日志
-description: ''
-tags: ['go']
-toc: false
+title: Go语言之日志
+description: 'Go 标准库 log 的常用方法、自定义日志记录器 log.New 与结构化日志 log/slog'
+tags: ['Go']
+toc: true
 date: 2025-05-30 18:38:52
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 标准库
 ---
 
 Go 语言内置了基本的日志库 `log`，自 Go 1.21 起又引入了更现代、结构化的日志库 `log/slog`

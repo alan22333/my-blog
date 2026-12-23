@@ -1,12 +1,13 @@
 ---
-title: go语言之时间与并发
+title: Go语言之时间与并发
 description: 'Go 语言中 Timer 和 Ticker 的原理和用法，它们都基于 Go 的 Goroutine 和 Channel 实现'
-tags: ['go']
+tags: ['Go']
 toc: true
 date: 2025-05-26 09:55:39
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 并发
 ---
 
 

@@ -1,10 +1,12 @@
 ---
 title: Python速通
 description: '速通一下Python，以备不时之需'
-tags: ['科研','python']
-toc: false
+tags: ['科研', 'Python']
+toc: true
 date: 2025-09-20 19:48:11
 categories:
+    - 科研
+    - 科研工具
 ---
 
 # Python 实用速成教程（科研导向，完整版）

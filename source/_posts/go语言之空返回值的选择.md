@@ -1,12 +1,13 @@
 ---
-title: go语言之空返回值的选择
-description: ''
-tags: ['go']
-toc: false
+title: Go语言之空返回值的选择
+description: 'Go 函数返回 nil 还是空值（空切片、空 map、零值结构体）的对比与类型设计建议'
+tags: ['Go']
+toc: true
 date: 2025-06-09 10:16:11
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 紧接着上一篇文章关于“空”的问题，在 Go 开发中经常碰到：**函数/方法返回结构体、切片、map、指针等时，应该返回 `nil`，还是返回空值（如 `T{}`、`[]T{}`、`map[T]U{}`）？**

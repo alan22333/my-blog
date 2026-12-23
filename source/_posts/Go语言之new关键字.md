@@ -1,12 +1,13 @@
 ---
 title: Go语言之new关键字
-description: ''
-tags: ['go']
-toc: false
+description: 'Go 语言 new 关键字的基本语法、使用场景与最佳实践'
+tags: ['Go']
+toc: true
 date: 2025-07-06 11:07:56
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 在 Go 语言中，内存分配主要有两种方式：一种是使用内建函数 `new`，另一种是使用复合字面量（如结构体字面量）或者 `make`。相比之下，`new` 看起来不常用，甚至被一些初学者误解为“类似 C++ 的 new”。

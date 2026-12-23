@@ -1,10 +1,12 @@
 ---
 title: Http安全header
 description: 'HTTP 响应头（HTTP Response Headers）为我们提供了一些简单却强大的手段，能帮助防御常见的攻击'
-tags: []
-toc: false
+tags: ['HTTP', 'Web安全']
+toc: true
 date: 2025-07-07 17:48:37
 categories:
+    - 技术
+    - 编程通识
 ---
 
 # 理解常见的 HTTP 安全响应头

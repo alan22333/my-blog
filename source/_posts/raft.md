@@ -1,12 +1,13 @@
 ---
 title: MIT-6824lab3：raft
 description: '记录一下raft这个lab的学习过程'
-tags: ['raft']
-toc: false
-date: 2026-02-7 21:49:20
+tags: ['Raft']
+toc: true
+date: 2026-02-07 21:49:20
 categories:
-    - go
-    - project
+    - 技术
+    - Go
+    - 项目笔记
 ---
 
 # 论文

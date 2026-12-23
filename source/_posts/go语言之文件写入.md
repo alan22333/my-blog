@@ -1,12 +1,13 @@
 ---
-title: go语言之文件写入
+title: Go语言之文件写入
 description: 'Go 的 os 包和 bufio 包提供了多种方式来向文件写入数据'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-29 16:45:21
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 标准库
 ---
 
 ## Go 语言文件写入详解与最佳实践

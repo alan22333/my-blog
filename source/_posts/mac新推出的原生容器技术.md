@@ -1,10 +1,12 @@
 ---
 title: mac新推出的原生容器技术-container
-description: ''
+description: 'macOS 原生容器工具 container CLI 的上手教程：启动服务、获取帮助与运行容器'
 tags: ['工具分享']
-toc: false
+toc: true
 date: 2025-06-18 07:15:50
 categories:
+    - 技术
+    - 工具
 ---
 
 地址：[container](https://github.com/apple/container)

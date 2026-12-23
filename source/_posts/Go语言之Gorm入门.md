@@ -1,12 +1,13 @@
 ---
 title: Go语言之Gorm入门
 description: '快速学习gorm操作mysql'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-07-17 18:02:00
 categories:
-    - go
-    - database
+    - 技术
+    - Go
+    - Web与后端
 ---
 
 

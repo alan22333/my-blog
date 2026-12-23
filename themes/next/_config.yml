@@ -21,7 +21,6 @@ minify: true
 custom_file_path:
   # head: source/_data/head.njk
   #header: source/_data/header.njk
-  sidebar: source/_data/sidebar.njk
   #postMeta: source/_data/post-meta.njk
   #postBodyStart: source/_data/post-body-start.njk
   #postBodyEnd: source/_data/post-body-end.njk
@@ -43,7 +42,7 @@ scheme: Muse
 #scheme: Gemini
 
 # 暗黑模式
-darkmode: false
+darkmode: true
 
 
 # ---------------------------------------------------------------
@@ -157,7 +156,8 @@ site_state: true
 # Key 是显示给最终用户的链接标签
 # `||` 分隔符前的值是目标永久链接，分隔符后的值是 Font Awesome 图标名称
 social:
-  Gitee: https://gitee.com/alan223 || fab fa-github
+  GitHub: https://github.com/alan22333 || fab fa-github
+  Gitee: https://gitee.com/alan223 || fa fa-link
   E-Mail: mailto:alan_root@outlook.com || fa fa-envelope
   #Weibo: https://weibo.com/yourname || fab fa-weibo
   #Twitter: https://twitter.com/yourname || fab fa-twitter
@@ -306,8 +306,8 @@ related_posts:
 # 文章编辑
 # 轻松在线浏览和编辑博客源代码
 post_edit:
-  enable: false
-  url: https://github.com/user-name/repo-name/tree/branch-name/subdirectory-name/ # 查看源代码的链接
+  enable: true
+  url: https://github.com/alan22333/my-blog/edit/main/source/ # 查看/编辑源代码的链接
   #url: https://github.com/user-name/repo-name/edit/branch-name/subdirectory-name/ # 分叉和编辑的链接
 
 # 如果存在，在文章底部显示上一篇和下一篇文章
@@ -880,7 +880,7 @@ local_search:
   # 将 HTML 字符串转换为可读的字符串
   unescape: false
   # 在页面加载时预加载搜索数据
-  preload: true
+  preload: false
 
 
 # ---------------------------------------------------------------

@@ -1,12 +1,13 @@
 ---
 title: gobyexample学习笔记01
 description: 'golang基础语法'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-12 19:41:03
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 # Go 语言学习笔记 - Lesson 01

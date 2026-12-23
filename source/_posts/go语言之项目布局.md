@@ -1,12 +1,13 @@
 ---
-title: go语言之项目布局
-description: ''
-tags: ['go']
-toc: false
+title: Go语言之项目布局
+description: 'Standard Go Project Layout：Go 项目目录结构（cmd/internal/pkg 等）的约定与说明'
+tags: ['Go']
+toc: true
 date: 2025-06-05 08:46:39
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 工程实践
 ---
 
 转自GitHub：(https://github.com/golang-standards/project-layout/tree/master)
@@ -51,7 +52,7 @@ Go 1.14 [`Go Modules`](https://go.dev/wiki/Modules) 终于可以投入生产了
 
 通常有一个小的 `main` 函数，从 `/internal` 和 `/pkg` 目录导入和调用代码，除此之外没有别的东西。
 
-有关示例，请参阅 [`/cmd`](cmd/README.md) 目录。
+有关示例，请参阅 [`/cmd`](https://github.com/golang-standards/project-layout/blob/master/cmd/README.md) 目录。
 
 ### `/internal`
 
@@ -65,7 +66,7 @@ Go 1.14 [`Go Modules`](https://go.dev/wiki/Modules) 终于可以投入生产了
 
 当根目录包含大量非 Go 组件和目录时，这也是一种将 Go 代码分组到一个位置的方法，这使得运行各种 Go 工具变得更加容易（正如在这些演讲中提到的那样: 来自 GopherCon EU 2018 的 [`Best Practices for Industrial Programming`](https://www.youtube.com/watch?v=PTE4VJIdHPg) , [GopherCon 2018: Kat Zien - How Do You Structure Your Go Apps](https://www.youtube.com/watch?v=oL6JBUk6tj0) 和 [GoLab 2018 - Massimiliano Pippi - Project layout patterns in Go](https://www.youtube.com/watch?v=3gQa1LWwuzk) ）。
 
-如果你想查看哪个流行的 Go 存储库使用此项目布局模式，请查看 [`/pkg`](pkg/README.md) 目录。这是一种常见的布局模式，但并不是所有人都接受它，一些 Go 社区的人也不推荐它。
+如果你想查看哪个流行的 Go 存储库使用此项目布局模式，请查看 [`/pkg`](https://github.com/golang-standards/project-layout/blob/master/pkg/README.md) 目录。这是一种常见的布局模式，但并不是所有人都接受它，一些 Go 社区的人也不推荐它。
 
 如果你的应用程序项目真的很小，并且额外的嵌套并不能增加多少价值(除非你真的想要:-)，那就不要使用它。当它变得足够大时，你的根目录会变得非常繁琐时(尤其是当你有很多非 Go 应用组件时)，请考虑一下。
 
@@ -85,7 +86,7 @@ Go 1.14 [`Go Modules`](https://go.dev/wiki/Modules) 终于可以投入生产了
 
 OpenAPI/Swagger 规范，JSON 模式文件，协议定义文件。
 
-有关示例，请参见 [`/api`](api/README.md) 目录。
+有关示例，请参见 [`/api`](https://github.com/golang-standards/project-layout/blob/master/api/README.md) 目录。
 
 ## Web 应用程序目录
 
@@ -113,7 +114,7 @@ System init（systemd，upstart，sysv）和 process manager/supervisor（runit�
 
 这些脚本保持了根级别的 Makefile 变得小而简单(例如， [`https://github.com/hashicorp/terraform/blob/main/Makefile`](https://github.com/hashicorp/terraform/blob/main/Makefile) )。
 
-有关示例，请参见  [`/scripts`](scripts/README.md) 目录。
+有关示例，请参见  [`/scripts`](https://github.com/golang-standards/project-layout/blob/master/scripts/README.md) 目录。
 
 ### `/build`
 
@@ -131,7 +132,7 @@ IaaS、PaaS、系统和容器编排部署配置和模板(docker-compose、kubern
 
 额外的外部测试应用程序和测试数据。你可以随时根据需求构造 `/test` 目录。对于较大的项目，有一个数据子目录是有意义的。例如，你可以使用 `/test/data` 或 `/test/testdata` (如果你需要忽略目录中的内容)。请注意，Go 还会忽略以“.”或“_”开头的目录或文件，因此在如何命名测试数据目录方面有更大的灵活性。
 
-有关示例，请参见  [`/test`](test/README.md) 目录。
+有关示例，请参见  [`/test`](https://github.com/golang-standards/project-layout/blob/master/test/README.md) 目录。
 
 ## 其他目录
 
@@ -139,19 +140,19 @@ IaaS、PaaS、系统和容器编排部署配置和模板(docker-compose、kubern
 
 设计和用户文档(除了 godoc 生成的文档之外)。
 
-有关示例，请参阅 [`/docs`](docs/README.md) 目录。
+有关示例，请参阅 [`/docs`](https://github.com/golang-standards/project-layout/blob/master/docs/README.md) 目录。
 
 ### `/tools`
 
 这个项目的支持工具。注意，这些工具可以从 `/pkg` 和 `/internal` 目录导入代码。
 
-有关示例，请参见 [`/tools`](tools/README.md) 目录。
+有关示例，请参见 [`/tools`](https://github.com/golang-standards/project-layout/blob/master/tools/README.md) 目录。
 
 ### `/examples`
 
 你的应用程序和/或公共库的示例。
 
-有关示例，请参见 [`/examples`](examples/README.md) 目录。
+有关示例，请参见 [`/examples`](https://github.com/golang-standards/project-layout/blob/master/examples/README.md) 目录。
 
 ### `/third_party`
 
@@ -169,7 +170,7 @@ Git hooks。
 
 如果你不使用 Github 页面，则在这里放置项目的网站数据。
 
-有关示例，请参见 [`/website`](website/README.md) 目录。
+有关示例，请参见 [`/website`](https://github.com/golang-standards/project-layout/blob/master/website/README.md) 目录。
 
 ## 你不应该拥有的目录
 

@@ -1,12 +1,13 @@
 ---
-title: go语言之结构体哈希方法
+title: Go语言之结构体哈希方法
 description: '比较对结构体进行哈希运算的两种方式'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-06-08 14:54:28
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 

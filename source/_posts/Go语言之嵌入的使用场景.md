@@ -1,12 +1,13 @@
 ---
 title: Go语言之嵌入的使用场景
 description: '嵌入结构体（Embedding）VS. 定义为普通字段（Named Field）'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-07-09 20:57:01
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 

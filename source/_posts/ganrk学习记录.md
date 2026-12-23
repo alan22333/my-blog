@@ -1,8 +1,8 @@
 ---
 title: gnark零知识证明实战指南
 description: 'Go语言中流行的零知识证明库（ZK）'
-tags: ['密码学',"ZK"]
-toc: false
+tags: ['密码学', 'ZK']
+toc: true
 date: 2025-10-11 14:21:38
 categories:
     - 科研

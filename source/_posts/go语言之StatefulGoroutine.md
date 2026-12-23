@@ -1,12 +1,13 @@
 ---
-title: go语言之Stateful Goroutine
+title: Go语言之Stateful Goroutine
 description: 'Stateful Goroutine 的解决方案：让一个专门的 Goroutine 来管理共享的数据，避免数据竞争'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-27 19:34:59
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 并发
 ---
 
 

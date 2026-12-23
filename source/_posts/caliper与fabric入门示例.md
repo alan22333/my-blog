@@ -1,12 +1,12 @@
 ---
 title: Caliper在Fabric网络上的入门示例
 description: '联盟链fabric和测试工具caliper的基本使用'
-tags: ['密码学','科研']
-toc: false
+tags: ['密码学', '科研']
+toc: true
 date: 2025-10-28 10:08:18
 categories:
     - 科研
-    - 密码学
+    - 区块链
 ---
 
 # Hyperledger Caliper 在 Fabric 上进行性能测试入门教程 (Go 语言链码)

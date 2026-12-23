@@ -1,12 +1,13 @@
 ---
 title: Go语言之再谈异常处理
 description: 'panic、recove、defer'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-07-07 18:34:43
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 

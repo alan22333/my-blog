@@ -1,12 +1,13 @@
 ---
-title: go语言之跨平台
+title: Go语言之跨平台
 description: '为什么 Go 可以跨平台？'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-06-04 14:30:38
 categories:
-    - go 
-    - basic
+    - 技术
+    - Go
+    - 工程实践
 ---
 
 # 为什么 Go 可以跨平台？一文讲透底层原理

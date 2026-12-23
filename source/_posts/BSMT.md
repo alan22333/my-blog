@@ -1,8 +1,8 @@
 ---
 title: Binary Sparse Merkle Tree (BSMT)
-description: ''
-tags: ['科研','区块链']
-toc: false
+description: 'Binary Sparse Merkle Tree（BSMT）二叉稀疏默克尔树的基本概念与运行机制'
+tags: ['科研', '区块链']
+toc: true
 date: 2025-11-21 14:02:48
 categories:
     - 科研

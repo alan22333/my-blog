@@ -1,10 +1,13 @@
 ---
 title: ENS域名系统
 description: 'ENS（Ethereum Name Service，以太坊域名服务）是以太坊上的去中心化域名解析系统'
-tags: ['web3']
-toc: false
+tags: ['Web3']
+toc: true
 date: 2025-05-04 20:05:20
 categories:
+    - 技术
+    - Web3
+    - 协议原理
 ---
 
 ### **ENS 域名简介**

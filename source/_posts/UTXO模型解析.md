@@ -1,10 +1,13 @@
 ---
 title: UTXO模型解析
 description: '什么是什么比特币的UTXO模型？'
-tags: ['web3']
-toc: false
+tags: ['Web3']
+toc: true
 date: 2025-06-08 14:17:17
 categories:
+    - 技术
+    - Web3
+    - 协议原理
 ---
 
 

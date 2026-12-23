@@ -1,11 +1,13 @@
 ---
 title: Chan实现原理
 description: 'Channel 的 hchan 结构、环形队列管理及发送接收的底层调度流程'
-tags: ['go','面试']
-toc: false
+tags: ['Go', '面试']
+toc: true
 date: 2026-01-31 15:02:23
 categories:
-    - 八股
+    - 技术
+    - Go
+    - 面试八股
 ---
 
 在 Go 语言中，Channel 是并发编程的核心，贯彻了 **"不要通过共享内存来通信，而要通过通信来共享内存"** 的设计哲学。

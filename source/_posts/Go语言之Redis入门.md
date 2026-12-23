@@ -1,12 +1,13 @@
 ---
 title: Go语言之Redis入门
 description: 'Redis 是一个高性能的K-V内存数据库，本文将详细讲解如何在Go语言中使用Redis和一些常见的最佳实践'
-tags: ['go','redis']
-toc: false
+tags: ['Go', 'Redis']
+toc: true
 date: 2025-07-26 18:13:45
 categories:
-    - go
-    - database
+    - 技术
+    - Go
+    - Web与后端
 ---
 
 

@@ -1,8 +1,8 @@
 ---
 title: PEKS加密
-description: ''
-tags: ['密码学','科研']
-toc: false
+description: '带关键字搜索的公钥加密（PEKS）的体系结构、核心算法与流程演示'
+tags: ['密码学', '科研']
+toc: true
 date: 2025-07-02 09:33:33
 categories:
     - 科研

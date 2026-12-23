@@ -1,10 +1,13 @@
 ---
 title: Solidity中的不可变量和常量
 description: '通过合理使用 `constant` 和 `immutable`，可以提升合约的 Gas 效率和安全可靠性。'
-tags: ['Solidity','web3']
-toc: false
+tags: ['Solidity', 'Web3']
+toc: true
 date: 2025-05-04 19:56:46
-categories: Solidity学习
+categories:
+    - 技术
+    - Web3
+    - Solidity
 ---
 
 ---

@@ -1,10 +1,11 @@
 ---
-title: Web3学习路线0.1
+title: Web3学习路线1
 description: '应学弟之请，总结分享一下鼠鼠的web3学习心得和路线规划'
-tags: ['web3','经验分享']
-toc: false
+tags: ['Web3', '经验分享']
+toc: true
 date: 2025-06-02 09:16:16
 categories:
+    - 其他
     - 经验分享
 ---
 

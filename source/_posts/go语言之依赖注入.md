@@ -1,12 +1,13 @@
 ---
-title: go语言之依赖注入
+title: Go语言之依赖注入
 description: '依赖注入是一种设计模式，它将组件所依赖的资源（例如数据库连接、日志工具、配置项等）“注入”到组件中，而不是让组件自己创建这些资源'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-06-06 14:11:14
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 工程实践
 ---
 
 

@@ -1,12 +1,13 @@
 ---
 title: Go语言之Swaggo
 description: 'Swaggo + Gin'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-09-02 18:25:17
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - Web与后端
 ---
 
 ---

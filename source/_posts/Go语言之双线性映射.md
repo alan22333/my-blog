@@ -1,8 +1,8 @@
 ---
 title: Go语言之双线性映射
 description: '复习一下双线性映射'
-tags: ['go','科研','密码学']
-toc: false
+tags: ['Go', '科研', '密码学']
+toc: true
 date: 2025-07-02 14:27:16
 categories:
     - 科研

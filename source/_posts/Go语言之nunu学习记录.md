@@ -1,12 +1,13 @@
 ---
 title: Go语言之nunu学习记录
 description: '学习nunu项目中的一些第三方包'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-08-29 09:35:44
 categories:
-    - go
-    - project
+    - 技术
+    - Go
+    - 项目笔记
 ---
 
 

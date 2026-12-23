@@ -1,12 +1,13 @@
 ---
-title: go语言之枚举
+title: Go语言之枚举
 description: '为什么 Go 没有 enum？'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-13 16:25:43
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 ---

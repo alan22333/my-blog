@@ -1,10 +1,13 @@
 ---
 title: Foundry上手指南
 description: 'Foundry 是一个开源的以太坊智能合约开发工具包，旨在提供快速、便携、模块化的开发体验。Foundry 完全用 Rust 编写，避免了繁重的 Node.js 依赖，性能暴打Hardhat'
-tags: ['Foundry','web3']
+tags: ['Foundry', 'Web3']
 toc: true
 date: 2025-05-05 19:03:16
-categories: Cyfrin Updraft
+categories:
+    - 技术
+    - Web3
+    - 开发工具
 ---
 
 ## Foundry 是什么

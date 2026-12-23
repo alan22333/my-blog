@@ -1,12 +1,13 @@
 ---
-title: go语言之URL解析
+title: Go语言之URL解析
 description: 'Go 语言的标准库 net/url 提供了强大且灵活的工具，用于解析、构建和操作 URL'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-28 18:09:22
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 标准库
 ---
 
 

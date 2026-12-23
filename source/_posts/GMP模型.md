@@ -1,11 +1,13 @@
 ---
 title: GMP模型
 description: '学习 Go 语言高并发的核心：GMP 架构设计、调度策略'
-tags: ['go','面试']
-toc: false
+tags: ['Go', '面试']
+toc: true
 date: 2026-02-06 16:10:07
 categories:
-    - 八股
+    - 技术
+    - Go
+    - 面试八股
 ---
 
 

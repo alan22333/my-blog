@@ -2,7 +2,7 @@
 title: PKEET加密
 description: '带等式测试的公钥加密（Public Key Encryption with Equality Test, PKEET），是一种在保密信息的同时，允许受信方判断两个密文是否加密了相同明文的加密方案。'
 tags: ['科研']
-toc: false
+toc: true
 date: 2025-07-09 15:16:50
 categories:
     - 科研

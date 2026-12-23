@@ -1,10 +1,13 @@
 ---
 title: Go语言之RPC实践：push VS. pull
-description: ''
-tags: []
-toc: false
+description: 'Go RPC 实战：Push 与 Pull 两种模式的实现对比，以及状态的三种管理方式'
+tags: ['Go', 'RPC']
+toc: true
 date: 2025-11-16 18:14:44
 categories:
+    - 技术
+    - Go
+    - Web与后端
 ---
 
 在本文中，我们使用两个示例学习一下go中的rpc的基本使用。这是一个非常经典的 RPC 应用场景：Master/Worker，其中Master负责分发任务，Worker负责接收并执行任务，然后返回结果。

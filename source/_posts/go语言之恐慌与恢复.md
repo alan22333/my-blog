@@ -1,12 +1,13 @@
 ---
-title: go语言之恐慌与恢复
+title: Go语言之恐慌与恢复
 description: 'panic 和 recover 机制提供了异常处理能力，但 Go 社区普遍认为应谨慎使用'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-28 10:03:51
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 # Go 语言中 panic 和 recover 的使用准则

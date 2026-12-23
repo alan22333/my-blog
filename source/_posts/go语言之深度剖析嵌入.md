@@ -1,12 +1,13 @@
 ---
-title: go语言之Embedding vs. OOP subclassing
+title: Go语言之Embedding vs. OOP subclassing
 description: '  嵌入和子类继承虽然在语法或语义上有相似之处，但设计哲学完全不同'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-06-03 09:31:04
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 Go 语言中的 **Embedding（嵌入）** 和传统面向对象编程（OOP）中的 **Subclassing（子类继承）** 是两种不同的代码复用与扩展机制。虽然它们在语法或语义上有相似之处，但设计哲学完全不同。

@@ -1,12 +1,13 @@
 ---
 title: gowebexamples学习笔记01
 description: 'go web开发基础知识'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-06-04 10:54:46
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - Web与后端
 ---
 
 # Go Web 开发笔记总结

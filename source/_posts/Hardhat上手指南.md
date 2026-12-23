@@ -1,10 +1,13 @@
 ---
 title: Hardhat上手指南
 description: 'Hardhat 是一个用于开发、测试和部署智能合约的开发环境。它提供了强大的工具和插件，帮助开发者更高效地构建以太坊和其他区块链应用'
-tags: ['hardhat', 'web3']
-toc: false
+tags: ['Hardhat', 'Web3']
+toc: true
 date: 2025-05-04 20:11:14
 categories:
+    - 技术
+    - Web3
+    - 开发工具
 ---
 
 Hardhat 是一个用于开发、测试和部署智能合约的开发环境。它提供了强大的工具和插件，帮助开发者更高效地构建以太坊和其他区块链应用。以下是 Hardhat 的基本使用指南：

@@ -1,10 +1,13 @@
 ---
 title: Go语言之Mysql-Proxy
 description: '一个用 Go 实现的 MySQL 代理程序，可以拦截、过滤和记录客户端与 MySQL 服务器之间的所有查询'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-11-29 15:57:16
 categories:
+    - 技术
+    - Go
+    - 项目笔记
 ---
 
 > 后言：本想做一个基于大模型的Mysql代理，后来发现好像不实际，把AI放在服务端没什么价值...

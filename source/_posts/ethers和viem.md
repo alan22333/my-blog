@@ -1,10 +1,13 @@
 ---
 title: ethers和viem快速入门
 description: '通过两段示例，对比ethers和viem的使用方法和设计思路'
-tags: ['ethers', 'viem', 'web3']
-toc: false
+tags: ['ethers', 'viem', 'Web3']
+toc: true
 date: 2025-05-04 18:10:43
 categories:
+    - 技术
+    - Web3
+    - 开发工具
 ---
 
 ### Ethers

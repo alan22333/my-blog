@@ -1,12 +1,13 @@
 ---
-title: go语言之结构体中的函数类型字段
+title: Go语言之结构体中的函数类型字段
 description: 'Go 语言奇技淫巧：结构体中的函数类型字段'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-06-02 14:28:19
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 ## Go 语言奇技淫巧：结构体中的函数类型字段

@@ -1,10 +1,12 @@
 ---
 title: JSXorJS
 description: '小白疑惑：React项目中文件扩展名的选择，JSX还是JS？'
-tags: [js]
-toc: false
+tags: ['JS']
+toc: true
 date: 2025-05-04 17:07:58
 categories:
+    - 技术
+    - 编程通识
 ---
 在React项目中，文件扩展名通常使用 `.js` 或 `.jsx`，选择其中一个主要取决于以下几个因素：
 

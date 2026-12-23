@@ -1,12 +1,13 @@
 ---
-title: go语言之错误处理
+title: Go语言之错误处理
 description: 'Go 不使用异常机制（try-catch），而是通过返回错误值来显式地处理错误'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-15 09:47:12
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 # Go语言中的错误处理详解

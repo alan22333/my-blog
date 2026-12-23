@@ -1,12 +1,13 @@
 ---
-title: go语言之chan struct{}
+title: Go语言之chan struct{}
 description: '一种特殊但非常实用的并发技巧'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-29 17:29:28
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 并发
 ---
 
 

@@ -1,10 +1,13 @@
 ---
-title: go语言之未知结构体反序列化
+title: Go语言之未知结构体反序列化
 description: 'JSON 解码到map[string]interface{} 来处理动态或未知结构数据的技巧'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-24 10:07:14
 categories:
+    - 技术
+    - Go
+    - 标准库
 ---
 
 ### 📝 技巧：解码 JSON 到 `map[string]interface{}`

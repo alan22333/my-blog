@@ -1,11 +1,13 @@
 ---
 title: Go语言基础语法
 description: '地鼠文档上找来的Go语言基础50问'
-tags: ['go','面试']
+tags: ['Go', '面试']
 toc: true
 date: 2026-02-13 13:39:20
 categories:
-    - 八股
+    - 技术
+    - Go
+    - 面试八股
 ---
 
 ### 1. 使用值为 nil 的 slice、map 会发生什么？

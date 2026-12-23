@@ -1,12 +1,13 @@
 ---
-title: go语言之RESTful Routing
+title: Go语言之RESTful Routing
 description: 'REST，全称 Representational State Transfer（表述性状态转移）'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-06-06 14:05:21
 categories:
-    - go 
-    - basic
+    - 技术
+    - Go
+    - Web与后端
 ---
 
 

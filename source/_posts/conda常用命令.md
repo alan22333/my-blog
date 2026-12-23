@@ -1,10 +1,12 @@
 ---
 title: conda常用命令
 description: 'Anaconda 是一个流行的 Python 数据科学平台，主要用于管理虚拟环境和包。'
-tags: ['科研', 'conda', 'python']
-toc: false
+tags: ['科研', 'Conda', 'Python']
+toc: true
 date: 2025-05-20 18:51:23
 categories:
+    - 科研
+    - 科研工具
 ---
 
 Anaconda 是一个流行的 Python 数据科学平台，主要用于管理虚拟环境和包。以下是常用的 Anaconda 命令分类整理：

@@ -1,10 +1,12 @@
 ---
 title: Git合作开发流程
 description: '使用Git进行团队协作开发可以高效管理代码'
-tags: ['git']
-toc: false
+tags: ['Git']
+toc: true
 date: 2025-05-04 20:00:20
 categories:
+    - 技术
+    - 工具
 ---
 
 使用Git进行团队协作开发可以高效管理代码，以下是详细步骤和最佳实践：

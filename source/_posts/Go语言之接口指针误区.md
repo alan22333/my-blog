@@ -1,12 +1,13 @@
 ---
 title: Go语言之接口指针误区
 description: '经典的初学者错误 *Interface'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-07-05 09:00:13
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 # 🧠 Go语言接口误区解析：为什么不能使用 `[]*Interface`？

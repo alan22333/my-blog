@@ -1,10 +1,13 @@
 ---
 title: Hardhat-ignition
 description: 'Hardhat Ignition 是 Hardhat 的一个插件，用于管理和自动化智能合约的部署流程'
-tags: ['hardhat','web3']
-toc: false
+tags: ['Hardhat', 'Web3']
+toc: true
 date: 2025-05-04 20:10:35
 categories:
+    - 技术
+    - Web3
+    - 开发工具
 ---
 **Hardhat Ignition** 是 Hardhat 的一个插件，用于管理和自动化智能合约的部署流程。它特别适合复杂的部署场景，例如需要部署多个合约、处理合约依赖关系或按特定顺序部署的场景。以下是 Hardhat Ignition 的常见用法和详细介绍：
 

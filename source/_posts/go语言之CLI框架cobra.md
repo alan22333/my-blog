@@ -1,12 +1,13 @@
 ---
-title: go语言之CLI框架：cobra
+title: Go语言之CLI框架：cobra
 description: 'Cobra 是一个用于创建强大现代 CLI 应用程序的 Go 库，许多知名项目如 Kubernetes、Docker 和 Hugo 都使用它。'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-25 08:36:31
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 工程实践
 ---
 
 

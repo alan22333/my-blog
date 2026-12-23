@@ -1,12 +1,13 @@
 ---
-title: go语言之最常用标准库
+title: Go语言之最常用标准库
 description: 'Go 的标准库提供了一系列强大且实用的内置包，涵盖了从基本 I/O 到网络编程等各种常见任务，无需外部依赖即可构建可靠的应用程序。'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-23 14:23:12
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 标准库
 ---
 
 **1. `fmt` 包:**

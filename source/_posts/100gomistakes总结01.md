@@ -1,12 +1,13 @@
 ---
 title: 100 go mistakes 总结01
 description: '《100 go mistakes》第二章内容总结'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-06-05 09:17:43
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 **Summary**

@@ -1,11 +1,13 @@
 ---
 title: GC垃圾回收：三色标记法与混合写屏障
 description: '常用的垃圾回收机制，以及Golang中的三色标记与混合写屏障(Write Barrier)'
-tags: ['go','面试']
-toc: false
+tags: ['Go', '面试']
+toc: true
 date: 2026-01-29 21:35:42
 categories:
-    - 八股
+    - 技术
+    - Go
+    - 面试八股
 ---
 
 

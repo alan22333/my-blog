@@ -1,10 +1,12 @@
 ---
 title: 远程通信协议：RPCvsHTTP
 description: 'RPC是什么？HTTP是什么？RPC和HTTP有什么区别？'
-tags: []
-toc: false
+tags: ['RPC', 'HTTP']
+toc: true
 date: 2025-05-24 11:44:48
 categories:
+    - 技术
+    - 编程通识
 ---
 
 # RPC与HTTP：理解远程通信的核心概念

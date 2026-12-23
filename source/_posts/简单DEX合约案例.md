@@ -1,11 +1,13 @@
 ---
 title: 简单DEX合约案例
 description: '简化的流动性合约'
-tags: ['web3','uniswap']
-toc: false
+tags: ['Web3', 'Uniswap']
+toc: true
 date: 2025-06-02 19:38:40
 categories:
-    - uniswap系列
+    - 技术
+    - Web3
+    - Solidity
 ---
 
 # 简单流动性合约 (Simple Liquidity Pool) 学习文档

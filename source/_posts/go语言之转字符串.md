@@ -1,12 +1,13 @@
 ---
-title: go语言之转字符串
+title: Go语言之转字符串
 description: 'go语言中的string(value)和value.(string)傻傻分不清'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-29 14:24:36
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 在 Go 语言中，`string(value)` 和 `value.(string)` 是两种完全不同的操作，它们用于不同的目的：

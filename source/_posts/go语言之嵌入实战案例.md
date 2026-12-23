@@ -1,12 +1,13 @@
 ---
-title: go语言之嵌入实战案例
+title: Go语言之嵌入实战案例
 description: '句几个例子说明//go:embed的具体用法'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-30 17:46:14
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 

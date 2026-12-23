@@ -6,10 +6,10 @@
 title: Hello there! I'm alan
 subtitle: '这是我的博客，欢迎交流学习'
 description: '一个喜欢探索的技术小白，目前正在读研'
-keywords: '考研, 技术, 生活'
+keywords: 'Go, 区块链, 密码学, Web3, 后端开发, 科研, 技术'
 author: Alan
-language: en
-timezone: ''
+language: zh-CN
+timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
@@ -110,8 +110,12 @@ deploy:
 search:
   path: search.xml
   field: post
-  format: html
+  format: striptags
   limit: 10000
+
+# 站点地图插件配置
+sitemap:
+  path: sitemap.xml
 
 markdown:
   preset: 'default'

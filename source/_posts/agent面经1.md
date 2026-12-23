@@ -2,11 +2,11 @@
 title: agent面经1
 description: '小红书上搜集的agent面经'
 tags: ['面经']
-toc: false
+toc: true
 date: 2026-03-22 16:28:12
 categories:
+    - 其他
     - 求职
-    - 面经
 ---
 
 ### 模块一：Agent 核心架构与设计 (Architecture & Planning)

@@ -1,12 +1,13 @@
 ---
-title: go语言之http
+title: Go语言之http
 description: 'Go 语言内置了功能强大的 `net/http` 包，用于构建 高性能 HTTP 服务 和 客户端请求'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-30 21:07:30
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 标准库
 ---
 
 Go 语言内置了功能强大的 `net/http` 包，用于构建 **高性能 HTTP 服务** 和 **客户端请求**。这是 Go 成为服务端开发热门语言的核心原因之一。

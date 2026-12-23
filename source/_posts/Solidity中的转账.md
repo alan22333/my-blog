@@ -1,10 +1,13 @@
 ---
 title: Solidity中的转账
 description: '在 Solidity 中，`transfer`、`send` 和 `call` 是用于向外部地址发送 ETH 的三种方法，但它们的行为和安全性存在显著差异。'
-tags: ['Solidity','web3']
-toc: false
+tags: ['Solidity', 'Web3']
+toc: true
 date: 2025-05-04 18:18:06
-categories: Solidity学习
+categories:
+    - 技术
+    - Web3
+    - Solidity
 ---
 在 Solidity 中，`transfer`、`send` 和 `call` 是用于向外部地址发送 ETH 的三种方法，但它们的行为和安全性存在显著差异。以下是它们的用法、区别及最佳实践。
 

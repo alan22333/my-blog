@@ -1,11 +1,13 @@
 ---
 title: Context上下文
 description: 'Context 的接口定义、派生树模型、取消传播机制及实战用法'
-tags: ['go','面试']
-toc: false
+tags: ['Go', '面试']
+toc: true
 date: 2026-02-04 18:00:59
 categories:
-    - 八股
+    - 技术
+    - Go
+    - 面试八股
 ---
 
 

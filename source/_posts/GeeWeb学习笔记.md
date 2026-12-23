@@ -1,12 +1,13 @@
 ---
 title: GeeWeb学习笔记
 description: '学习Geektutu博客中的第一个开源项目GeeWeb：手搓一个gin风格的web框架'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-12-06 16:43:49
 categories:
-    - go
-    - project
+    - 技术
+    - Go
+    - 项目笔记
 ---
 
 > 未完待续。。。

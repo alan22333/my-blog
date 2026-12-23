@@ -1,12 +1,13 @@
 ---
 title: Go语言之调试利器Air
 description: 'Air是一个专为 Go 应用打造的热重载工具。它能够在你保存代码时，自动帮你完成编译、重启应用的流程，让你专注于代码开发，无需手动操作重启程序。'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-07-26 23:46:46
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 工程实践
 ---
 
 ## 一、Air 是什么？

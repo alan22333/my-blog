@@ -1,12 +1,13 @@
 ---
-title: go语言之文件读取
+title: Go语言之文件读取
 description: 'Go 的 `os` 包和 `io` 包提供了丰富的功能来读取和写入文件'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-29 16:32:35
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 标准库
 ---
 
 

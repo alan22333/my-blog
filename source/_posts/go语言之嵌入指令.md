@@ -1,12 +1,13 @@
 ---
-title: go语言之嵌入指令
+title: Go语言之嵌入指令
 description: ' Go 1.16 引入的一项新特性，它允许你在编译时将文件或目录的内容嵌入到 Go 程序中，不需要额外的文件打包工具'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-30 17:36:30
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 在 Go 语言中，`//go:embed`指令是 Go 1.16 引入的一项新特性，它允许你在编译时**将文件或目录的内容嵌入到 Go 程序中**，不需要额外的文件打包工具。这项功能主要通过标准库中的 [`embed`](https://pkg.go.dev/embed) 包实现。

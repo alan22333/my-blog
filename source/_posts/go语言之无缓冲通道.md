@@ -1,12 +1,13 @@
 ---
-title: go语言之无缓冲通道
+title: Go语言之无缓冲通道
 description: 'go语言中的无缓冲通道为何会造成阻塞，何种情况下适合使用？'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-18 18:07:44
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 并发
 ---
 Go 语言中的通道（`channel`）是用于**协程间通信**的核心工具。它有两种形式：**无缓冲通道** 和 **有缓冲通道**。
 

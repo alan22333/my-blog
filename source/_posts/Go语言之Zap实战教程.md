@@ -1,12 +1,13 @@
 ---
 title: Go语言之Zap实战教程
 description: ' Zap 日志框架与 Gin、Viper 和 Google Wire 相结合，构建一个功能完备、灵活且易于维护的日志系统'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-09-05 16:03:24
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 工程实践
 ---
 
 # Go 应用中的 Zap 日志框架实战：Gin + Viper + Wire

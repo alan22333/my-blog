@@ -1,12 +1,13 @@
 ---
-title: go语言之接口设计原则
+title: Go语言之接口设计原则
 description: '接口设计要聚焦最小功能集（遵循接口隔离原则）,并使用组合接口，将多个小接口组合成更大接口'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-05-15 10:05:08
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - 语言基础
 ---
 
 假设接口定义如下：

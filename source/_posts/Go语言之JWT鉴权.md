@@ -1,12 +1,13 @@
 ---
 title: Go语言之JWT鉴权
 description: 'JWT（JSON Web Token）是一种开放标准（RFC 7519），用于在网络应用环境间以一种简洁、安全的方式传递信息，常用于身份认证与授权'
-tags: ['go']
-toc: false
+tags: ['Go']
+toc: true
 date: 2025-07-28 16:23:45
 categories:
-    - go
-    - basic
+    - 技术
+    - Go
+    - Web与后端
 ---
 
 
